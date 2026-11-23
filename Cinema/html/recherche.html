@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+    <head>
+        <meta charset="UTF-8"/>
+        <link href="../css/style.css" rel="stylesheet">
+        <title>Page de recherche</title>
+        <script src="https://kit.fontawesome.com/6233460964.js" crossorigin="anonymous"></script>
+
+    </head>
+
+    <body>
+        
+        <header>
+            <nav>
+                <ul class="navigation" aria-label="Liste de liens de navigations">  
+                    <li><a href="index.html"><i class="fa-solid fa-house-user"></i></a></li>
+                    <li><a href="#">Rechercher</a></li>
+                    <li><a href="#">Lien</a></li>
+                    <li><a href="#">Lien</a></li>
+
+                </ul>
+            </nav>
+
+        </header>
+
+        <main>
+            <div class="recherche">
+                <textarea id="recherche_input"></textarea>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Titre</th>
+                            <th>Année</th>
+                            <th>Affiche</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableauFilms"></tbody>
+                </table>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <div>
+                <h4>Nos réseaux</h4>
+                <a href="404.html" title="Déplacement vers notre page Instagram"><i class="fa-brands fa-instagram"></i>Instagram</a>
+                <a href="404.html" title="Déplacement vers notre page Facebook"><i class="fa-brands fa-facebook"></i>Facebook</a>
+                <a href="404.html" title="Déplacement vers notre page X (Twiter)"><i class="fa-brands fa-x-twitter"></i>X (Twiter)</a>
+            </div>
+
+            <div>
+                <h4>Nous contacter :</h4>
+                <p>Téléphone : 04 26 95 48 75</p>
+                <p>E-mail : cinema.corporation@gmail.com</p>
+            </div>
+
+            <div>
+                <h4>Liens Principaux :</h4>
+            </div>
+
+            <div class="copyright">
+                <p><i class="fa-regular fa-copyright"></i>Cinema Corporation - Tous droits réservés</p>
+            </div>
+
+        </footer>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+        <script type="text/javascript" src="../js/script.js"></script>
+        <script type="text/javascript" src="../js/recherche.js"></script>
+    </body>
+
+</html>

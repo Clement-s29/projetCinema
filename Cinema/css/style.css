@@ -29,6 +29,14 @@ body, header {
   color: var(--couleur-texte);
 }
 
+h1, h2, h3 {
+  color: var(--couleur-principale);
+}
+
+
+
+/*footer*/
+
 footer {
     background-color: var(--couleur-principale);
     display: flex;
@@ -36,6 +44,7 @@ footer {
     justify-content: space-evenly;
     padding-bottom: 25px;
     flex-wrap: wrap;
+    color: var(--couleur-texte-secondaire);
 }
 
 footer > div {
@@ -43,10 +52,19 @@ footer > div {
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
+
 }
 
-h1, h2, h3 {
-  color: var(--couleur-principale);
+footer > div a {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+    align-items: center;
 }
 
 
@@ -84,9 +102,10 @@ a {
 }
 
 
+
 /*film a la une*/
 
-.top_film {
+.top_film, .recherche {
     align-items: center;
     justify-content: center;
     display: flex;
@@ -96,11 +115,12 @@ a {
     background-position: 50%;
 }
 
-.top_film p {
+.top_film p, .recherche p {
     width: 400px;
     text-align: center;
 }
 
+<<<<<<< HEAD
 .carousel {
     display: flex;
     align-items: center;
@@ -119,3 +139,41 @@ a {
     width: 450px;
     padding: 20px;
 }
+=======
+.film_presentation {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+/*page erreur 404*/
+
+.titre_404 {
+    font-size: 6rem;
+    align-self: center;
+}
+
+
+
+
+
+
+
+
+
+
+/*recherche film*/
+
+.recherche textarea {
+    margin: 15px;
+    padding: 5px;
+}
+
+.affiche_recherche {
+    width: 130px;
+    height: 190px;
+}
+>>>>>>> b65fc005fc220f5ffe9e25b71381ea25ce52bc5c
