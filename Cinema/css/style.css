@@ -29,6 +29,14 @@ body, header {
   color: var(--couleur-texte);
 }
 
+h1, h2, h3 {
+  color: var(--couleur-principale);
+}
+
+
+
+/*footer*/
+
 footer {
     background-color: var(--couleur-principale);
     display: flex;
@@ -36,6 +44,7 @@ footer {
     justify-content: space-evenly;
     padding-bottom: 25px;
     flex-wrap: wrap;
+    color: var(--couleur-texte-secondaire);
 }
 
 footer > div {
@@ -43,10 +52,19 @@ footer > div {
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
+
 }
 
-h1, h2, h3 {
-  color: var(--couleur-principale);
+footer > div a {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+    align-items: center;
 }
 
 
@@ -84,6 +102,7 @@ a {
 }
 
 
+
 /*film a la une*/
 
 .top_film {
@@ -100,3 +119,26 @@ a {
     width: 400px;
     text-align: center;
 }
+
+.film_presentation {
+    align-self: center;
+}
+
+
+
+/*page erreur 404*/
+
+.titre_404 {
+    font-size: 6rem;
+    align-self: center;
+}
+
+
+
+
+
+
+
+
+
+
