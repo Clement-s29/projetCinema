@@ -1,12 +1,11 @@
 const API_KEY ="8b2d5eb6";
 const url = `https://www.omdbapi.com/?apikey=${API_KEY}&t=Batman`;
+const main = document.querySelector(".top_film");
 fetch(url)
 .then(response => response.json())
 .then(data => {
     if (data.Response === "True") {
         console.log(data);
-
-        const main = document.querySelector("main");
 
         const title = document.createElement("h2");
         title.textContent = data.Title;
@@ -31,7 +30,12 @@ fetch(url)
         const plot = document.createElement("p");
         plot.textContent = "Synopsis : " + data.Plot;
 
-        main.append(title, poster, year, genre, actors, plot);
+        main.appendChild(title);
+        main.appendChild(poster);
+        main.appendChild(year);
+        main.appendChild(genre);
+        main.appendChild(actors);
+        main.appendChild(plot);
 
 
     } else {
@@ -43,4 +47,4 @@ fetch(url)
     console.log("Erreur :", error);
 });
 
-getMovie();
+//getMovie();

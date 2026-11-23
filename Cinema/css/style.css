@@ -26,8 +26,6 @@ body, header {
   padding: 0;
   font-family: Arial, sans-serif;
   background-color: var(--couleur-fond);
-  background-image: url("../images/rideaux.png");
-  background-size: 100%;
   color: var(--couleur-texte);
 }
 
@@ -89,5 +87,16 @@ a {
 /*film a la une*/
 
 .top_film {
-    
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../images/rideaux.png");
+    background-size: 120%;
+    background-position: 50%;
+}
+
+.top_film p {
+    width: 400px;
+    text-align: center;
 }
