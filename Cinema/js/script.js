@@ -1,43 +1,70 @@
+const tendance = ["Hunger-Games:-sunrise-on-the-reaping", "godzilla-minus-zero", "Jupiter&y=2026", "spider-man:brand-new-day", "the-odyssey", "project-hail-mary"]
+
 const API_KEY ="8b2d5eb6";
-const url = `https://www.omdbapi.com/?apikey=${API_KEY}&s=Batman`;
+const url = `https://www.omdbapi.com/?apikey=${API_KEY}&t=`;
 const main = document.querySelector(".top_film");
-fetch(url)
-.then(response => response.json())
+let films = [];
+let filmActuel =0;
+
+const poster = document.querySelector("#film-poster");
+const title = document.querySelector("#film-title");
+const year = document.querySelector("#film-year");
+const genre = document.querySelector("#film-genre");
+const plot = document.querySelector("#film-plot");
+const prev = document.querySelector("#prev");
+const next = document.querySelector("#next");
+
+
+Promise.all(
+    tendance.map(film => {
+        return fetch(url + encodeURIComponent(film))
+            .then(response => response.json());
+    })
+)
 .then(data => {
-    if (data.Response === "True") {
-        console.log(data);
+    films = data.filter(film => film.Response === "True");
 
-        data.Search.forEach(film => {
-            
-            const card = document.createElement("div");
-        
-            const title = document.createElement("h2");
-            title.textContent = film.Title;
+    console.log(films);
 
-            const poster = document.createElement("img");
-            poster.src = film.Poster;
-
-            console.log(film.Title, film.Poster);
-            poster.alt = film.Title;
-            poster.width = 200;
-
-            const year = document.createElement("p");
-            year.textContent = "Année : " + film.Year;
-
-
-            main.appendChild(title);
-            main.appendChild(poster);
-            main.appendChild(year);
-            main.appendChild(card);
-        });
-
-    } else {
-        console.log(data.Error);
-    }
-    
+    afficherFilm();
 })
 .catch(error => {
     console.log("Erreur :", error);
 });
 
+
+function afficherFilm() {
+    const film = films[filmActuel];
+
+    poster.src = film.Poster;
+    poster.alt = film.Title;
+
+    title.textContent = film.Title;
+    year.textContent = "Année : " + film.Year;
+    genre.textContent = "Genre : " + film.Genre;
+    plot.textContent = "Synopsis : " + film.Plot;
+}
+
+///pour la fleche next=>:
+next.addEventListener("click", () => {
+    filmActuel++;
+
+    if (filmActuel >= films.length) {
+        filmActuel =0;
+    }
+
+    afficherFilm();
+});
+
+///pour la fleche précédent<=:
+prev.addEventListener("click", () => {
+    filmActuel--;
+
+    if (filmActuel < 0) {
+        filmActuel = films.length -1;
+        
+    }
+
+    afficherFilm();
+});
 //getMovie();

@@ -90,7 +90,7 @@ a {
     align-items: center;
     justify-content: center;
     display: flex;
-    flex-direction: column;
+    flex-direction: row ;
     background-image: url("../images/rideaux.png");
     background-size: 120%;
     background-position: 50%;
@@ -99,4 +99,23 @@ a {
 .top_film p {
     width: 400px;
     text-align: center;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+}
+
+#film-poster {
+    width: 450px;
+    height:550px;
+    object-fit: cover;
+}
+
+.film-info {
+    width: 450px;
+    padding: 20px;
 }
