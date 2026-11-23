@@ -120,6 +120,10 @@ a {
     text-align: center;
 }
 
+.film_presentation {
+    align-self: center;
+}
+
 
 
 /*page erreur 404*/
