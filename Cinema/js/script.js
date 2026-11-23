@@ -1,5 +1,5 @@
 const API_KEY ="8b2d5eb6";
-const url = `https://www.omdbapi.com/?apikey=${API_KEY}&t=Batman`;
+const url = `https://www.omdbapi.com/?apikey=${API_KEY}&s=Batman`;
 const main = document.querySelector(".top_film");
 fetch(url)
 .then(response => response.json())
@@ -7,36 +7,29 @@ fetch(url)
     if (data.Response === "True") {
         console.log(data);
 
-        const title = document.createElement("h2");
-        title.textContent = data.Title;
+        data.Search.forEach(film => {
+            
+            const card = document.createElement("div");
+        
+            const title = document.createElement("h2");
+            title.textContent = film.Title;
 
-        const poster = document.createElement("img");
-        poster.src = data.Poster;
-        poster.alt = data.Title;
-        poster.width = 200;
+            const poster = document.createElement("img");
+            poster.src = film.Poster;
 
-        const year = document.createElement("p");
-        year.textContent = "Année : " + data.Year;
+            console.log(film.Title, film.Poster);
+            poster.alt = film.Title;
+            poster.width = 200;
 
-
-        const genre = document.createElement("p");
-        genre.textContent = "Genre : " + data.Genre;
-
-
-        const actors = document.createElement("p");
-        actors.textContent = "Acteurs : " + data.Actors;
+            const year = document.createElement("p");
+            year.textContent = "Année : " + film.Year;
 
 
-        const plot = document.createElement("p");
-        plot.textContent = "Synopsis : " + data.Plot;
-
-        main.appendChild(title);
-        main.appendChild(poster);
-        main.appendChild(year);
-        main.appendChild(genre);
-        main.appendChild(actors);
-        main.appendChild(plot);
-
+            main.appendChild(title);
+            main.appendChild(poster);
+            main.appendChild(year);
+            main.appendChild(card);
+        });
 
     } else {
         console.log(data.Error);
