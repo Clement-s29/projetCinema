@@ -2,7 +2,7 @@ const tendance = ["Hunger-Games:-sunrise-on-the-reaping", "godzilla-minus-zero",
 
 
 const API_KEY ="8b2d5eb6";
-const url = `https://www.omdbapi.com/?apikey=${API_KEY}&t=`;
+const url = `https://www.omdbapi.com/?apikey=${API_KEY}&t=batman`;
 const main = document.querySelector(".top_film");
 fetch(url)
 .then(response => response.json())

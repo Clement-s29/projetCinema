@@ -86,7 +86,7 @@ a {
 
 /*film a la une*/
 
-.top_film {
+.top_film, .recherche {
     align-items: center;
     justify-content: center;
     display: flex;
@@ -96,7 +96,16 @@ a {
     background-position: 50%;
 }
 
-.top_film p {
+.top_film p, .recherche p {
     width: 400px;
     text-align: center;
 }
+
+/*recherche film*/
+
+.recherche textarea {
+    margin: 15px;
+    padding: 5px;
+}
+
+
