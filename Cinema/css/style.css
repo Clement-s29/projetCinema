@@ -31,6 +31,22 @@ body, header {
   color: var(--couleur-texte);
 }
 
+footer {
+    background-color: var(--couleur-principale);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+footer > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
 h1, h2, h3 {
   color: var(--couleur-principale);
 }
@@ -53,6 +69,7 @@ ul {
     padding: 10px;
     padding-left: 15px;
     padding-right: 15px;
+    color: var(--couleur-texte-secondaire);
 }
 
 .navigation li:hover {
