@@ -115,12 +115,15 @@ a {
     background-position: 50%;
 }
 
+.recherche {
+    flex-direction: column;
+}
+
 .top_film p, .recherche p {
     width: 400px;
     text-align: center;
 }
 
-<<<<<<< HEAD
 .carousel {
     display: flex;
     align-items: center;
@@ -139,7 +142,6 @@ a {
     width: 450px;
     padding: 20px;
 }
-=======
 .film_presentation {
     align-items: center;
     justify-content: center;
@@ -176,4 +178,3 @@ a {
     width: 130px;
     height: 190px;
 }
->>>>>>> b65fc005fc220f5ffe9e25b71381ea25ce52bc5c
