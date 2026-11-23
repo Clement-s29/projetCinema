@@ -1,0 +1,76 @@
+/*variables couleurs*/
+
+:root {
+  --couleur-fond: #c1c1c1;
+  --couleur-texte: #222222;
+  --couleur-texte-secondaire: #f0f0f0;
+  --couleur-principale: #760000;
+  --couleur-principale-dessus: #b40000;
+  --couleur-carte: #f0f0f0;
+}
+
+.dark-theme {
+  --couleur-fond: #393939;
+  --couleur-texte: #f0f0f0;
+  --couleur-principale: #590000;
+  --couleur-principale-dessus: #a00000;
+  --couleur-carte: #2e2e2e;
+}
+
+
+
+/*style de base*/
+
+body, header {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--couleur-fond);
+  background-image: url("../images/rideaux.png");
+  background-size: 100%;
+  color: var(--couleur-texte);
+}
+
+h1, h2, h3 {
+  color: var(--couleur-principale);
+}
+
+
+
+/*bare de navigation*/
+
+ul {
+    background-color: var(--couleur-principale);
+    margin: 0;
+    padding: 0;
+    display: flow-root;
+    list-style-type: none;
+}
+
+.navigation li {
+    float: left;
+    font-size: 1.3rem;
+    padding: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.navigation li:hover {
+    background-color: var(--couleur-principale-dessus);
+}
+
+#navigation_d {
+    float: right;
+}
+
+a {
+    text-decoration: none;
+    color: var(--couleur-texte-secondaire);
+}
+
+
+/*film a la une*/
+
+.top_film {
+
+}
