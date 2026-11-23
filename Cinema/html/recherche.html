@@ -26,8 +26,18 @@
 
         <main>
             <div class="recherche">
-                <textarea></textarea>
+                <textarea id="recherche_input"></textarea>
 
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Titre</th>
+                            <th>Genre</th>
+                            <th>Année</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableauFilms"></tbody>
+                </table>
 
             </div>
 
@@ -57,7 +67,10 @@
 
         </footer>
 
+
+        <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
         <script type="text/javascript" src="../js/script.js"></script>
+        <script type="text/javascript" src="../js/recherche.js"></script>
     </body>
 
 </html>
