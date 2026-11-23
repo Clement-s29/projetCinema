@@ -152,4 +152,7 @@ a {
     padding: 5px;
 }
 
-
+.affiche_recherche {
+    width: 130px;
+    height: 190px;
+}

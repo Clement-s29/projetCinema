@@ -30,7 +30,7 @@ function rechercheFilm() {
                         const ligne = document.createElement("tr");
                         lien.appendChild(ligne)
                         lien.setAttribute("src", "")
-                        ligne.innerHTML = "<td>" + film.Title + "</td><td>" + film.Genre + "</td><td>" + film.Year + "</td>";
+                        ligne.innerHTML = "<td>" + film.Title + "</td><td>" + film.Year + "</td>" + `<td><img src="${film.Poster}" class="affiche_recherche"></img></td>`;
                         tableau.appendChild(ligne);
                     }
                 });
