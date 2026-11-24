@@ -293,5 +293,10 @@ button:hover {
     }
 }
 
+p::first-line {
+  letter-spacing: 4px;
+  word-spacing: 4px;
+}
+
 
 
