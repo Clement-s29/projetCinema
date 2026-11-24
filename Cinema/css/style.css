@@ -184,6 +184,8 @@ button {
 
 button:hover {
     background-color: var(--couleur-principale-dessus);
+}
+
 #notation {
     text-align: center;
     margin: 0;
