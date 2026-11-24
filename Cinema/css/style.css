@@ -110,13 +110,14 @@ a {
     justify-content: center;
     display: flex;
     flex-direction: row ;
-    background-image: url("../images/rideaux.png");
-    background-size: 120%;
-    background-position: 50%;
 }
 
 .recherche {
     flex-direction: column;
+    background-image: url("../images/rideaux.png");
+    background-size: 120%;
+    background-position: 50%;
+    padding: 25px;
 }
 
 .top_film p, .recherche p {
@@ -149,6 +150,12 @@ a {
     flex-direction: column;
 }
 
+.presentation_carousel {
+    background-image: url("../images/rideaux.png");
+    background-size: 120%;
+    background-position: 50%;
+}
+
 
 
 /*page erreur 404*/
@@ -177,4 +184,16 @@ a {
 .affiche_recherche {
     width: 130px;
     height: 190px;
+}
+
+#colonne1 {
+    column-width: 80px;
+}
+
+#colonne2 {
+    column-width: 50px;
+}
+
+#colonne3 {
+    column-width: 100px;
 }
