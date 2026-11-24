@@ -16,7 +16,7 @@ const next = document.querySelector("#next");
 
 Promise.all(
     tendance.map(film => {
-        return fetch(url + "t=" + encodeURIComponent(film))
+        return fetch(url + "t=" + film)
             .then(response => response.json());
     })
 )
