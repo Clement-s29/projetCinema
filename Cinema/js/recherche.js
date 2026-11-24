@@ -8,7 +8,7 @@ const url = `https://www.omdbapi.com/?apikey=${API_KEY}&`;
 console.log(recherche);
 
 
-
+// Fonction pour créer le lien du film
 function creerLienFilm(film) {
     const lien = document.createElement("a");
 
@@ -20,10 +20,10 @@ function creerLienFilm(film) {
 
 function rechercheFilm() {
 
-    
+    // Recherche
     let urlRecherche = url + "s=" + recherche.value;
 
-    
+    // Recherche par date
     if (date != null && date.value != "") {
         urlRecherche += "&y=" + date.value;
     }
@@ -48,31 +48,31 @@ function rechercheFilm() {
                         const annee = document.createElement("td");
                         const affiche = document.createElement("td");
 
-                        
+                        // Titre et année
                         titre.textContent = film.Title;
                         annee.textContent = film.Year;
 
-                        
+                        // Création du lien
                         const lien = creerLienFilm(film);
 
-                        
+                        // Création de l'image
                         const image = document.createElement("img");
                         image.src = film.Poster;
                         image.alt = film.Title;
                         image.classList.add("affiche_recherche");
 
-                        
+                        // Ajouter l'image au lien
                         lien.appendChild(image);
 
-                        
+                        // Ajouter le lien à la cellule
                         affiche.appendChild(lien);
 
-                        
+                        // Ajouter les cellules à la ligne
                         ligne.appendChild(titre);
                         ligne.appendChild(annee);
                         ligne.appendChild(affiche);
 
-                        
+                        // Ajouter la ligne au tableau
                         tableau.appendChild(ligne);
                     }
                 });

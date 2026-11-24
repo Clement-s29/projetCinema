@@ -184,6 +184,8 @@ button {
 
 button:hover {
     background-color: var(--couleur-principale-dessus);
+}
+
 #notation {
     text-align: center;
     margin: 0;
@@ -230,3 +232,66 @@ button:hover {
 #colonne3 {
     column-width: 100px;
 }
+
+/*page movie details*/
+
+.movie_details {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px 8%;
+    background-image: var(--img-background);
+    background-size: cover;
+    background-position: center;
+    min-height: 600px;
+}
+
+.movie_poster img {
+    width: 320px;
+    height: 470px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.movie_info {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.movie_info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.movie_info p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--couleur-texte);
+}
+
+.movie_info h3 {
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .movie_details {
+        flex-direction: column;
+        padding: 30px 15px;
+        gap: 25px;
+    }
+    .movie_poster img {
+        width: 240px;
+        height: 350px;
+    }
+    
+    .movie_info {
+        text-align: center;
+    }
+}
+
+
+
