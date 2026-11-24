@@ -12,6 +12,7 @@ const genre = document.querySelector("#film-genre");
 const plot = document.querySelector("#film-plot");
 const prev = document.querySelector("#prev");
 const next = document.querySelector("#next");
+const note = document.querySelector("#notation");
 
 
 Promise.all(
@@ -42,6 +43,43 @@ function afficherFilm() {
     year.textContent = "Année : " + film.Year;
     genre.textContent = "Genre : " + film.Genre;
     plot.textContent = "Synopsis : " + film.Plot;
+
+    note.innerHTML = "";
+
+    if (film.Ratings.length == 0) {
+        note.textContent = "Pas encore de notation"
+    }
+    else {
+        let internetNote = parseFloat(film.Ratings[0].Value.slice(0, -3))
+        let compteur = 5
+        while (internetNote >= 1){
+            if (internetNote >= 2) {
+                internetNote -= 2
+                console.log("passé")
+                const etoile = document.createElement("i")
+                etoile.classList.add("fa-solid")
+                etoile.classList.add("fa-star")
+                note.appendChild(etoile)
+                compteur -= 1
+            }
+            else {
+                internetNote -= 1
+                const demiEtoile = document.createElement("i")
+                demiEtoile.classList.add("fa-solid")
+                demiEtoile.classList.add("fa-star-half-stroke")
+                note.appendChild(demiEtoile)
+                compteur -= 1
+            }
+        }
+        while (compteur > 0) {
+            const etoileVide = document.createElement("i")
+            etoileVide.classList.add("fa-regular")
+            etoileVide.classList.add("fa-star")
+            note.appendChild(etoileVide)
+            compteur -= 1
+        }
+    }
+
 }
 
 ///pour la fleche next=>:

@@ -156,6 +156,12 @@ a {
     background-position: 50%;
 }
 
+#notation {
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+}
+
 
 
 /*page erreur 404*/

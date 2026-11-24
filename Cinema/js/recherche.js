@@ -22,7 +22,6 @@ function rechercheFilm() {
         .then(data => {
             if (data.Response === "True") {
                 console.log(data);
-                console.log("passé")
 
                 tableau.innerHTML = "";
                 
