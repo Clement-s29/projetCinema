@@ -6,7 +6,7 @@
   --couleur-texte-secondaire: #f0f0f0;
   --couleur-principale: #760000;
   --couleur-principale-dessus: #b40000;
-  --couleur-carte: #f0f0f0;
+  --couleur-box: #525252;
 }
 
 .dark-theme {
@@ -14,7 +14,7 @@
   --couleur-texte: #f0f0f0;
   --couleur-principale: #590000;
   --couleur-principale-dessus: #a00000;
-  --couleur-carte: #2e2e2e;
+  --couleur-box: #7f7f7f;
 }
 
 
@@ -137,12 +137,20 @@ a {
     width: 450px;
     height:550px;
     object-fit: cover;
+    border-radius: 30px;
+    margin: 5px;
 }
 
 .film-info {
-    width: 450px;
+    width: 400px;
+    height: 500px;
     padding: 20px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
 }
+
 .film_presentation {
     align-items: center;
     justify-content: center;
@@ -156,6 +164,21 @@ a {
     background-position: 50%;
 }
 
+button {
+    color: var(--couleur-texte-secondaire);
+    text-shadow: var(--couleur-texte) 1px 1px 5px;
+    background-color: var(--couleur-principale);
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    font-size: 1.7rem;
+    text-align: center;
+}
+
+button:hover {
+    background-color: var(--couleur-principale-dessus);
+}
+
 
 
 /*page erreur 404*/
@@ -164,11 +187,6 @@ a {
     font-size: 6rem;
     align-self: center;
 }
-
-
-
-
-
 
 
 
