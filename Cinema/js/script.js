@@ -44,7 +44,7 @@ function afficherFilm() {
     genre.textContent = "Genre : " + film.Genre;
     plot.textContent = "Synopsis : " + film.Plot;
 
-    note.innerHTML = "";
+    note.innerHTML = "<p>Notation d'Internet Movie Database : </p>";
 
     if (film.Ratings.length == 0) {
         note.textContent = "Pas encore de notation"
