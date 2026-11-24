@@ -1,20 +1,22 @@
 /*variables couleurs*/
 
 :root {
-  --couleur-fond: #c1c1c1;
-  --couleur-texte: #222222;
-  --couleur-texte-secondaire: #f0f0f0;
-  --couleur-principale: #760000;
-  --couleur-principale-dessus: #b40000;
-  --couleur-carte: #f0f0f0;
+    --couleur-fond: #c1c1c1;
+    --couleur-texte: #222222;
+    --couleur-texte-secondaire: #f0f0f0;
+    --couleur-principale: #760000;
+    --couleur-principale-dessus: #b40000;
+    --couleur-carte: #f0f0f0;
+    --img-background: url(../images/rideaux.png);
 }
 
 .dark-theme {
-  --couleur-fond: #393939;
-  --couleur-texte: #f0f0f0;
-  --couleur-principale: #590000;
-  --couleur-principale-dessus: #a00000;
-  --couleur-carte: #2e2e2e;
+    --couleur-fond: #393939;
+    --couleur-texte: #f0f0f0;
+    --couleur-principale: #590000;
+    --couleur-principale-dessus: #a00000;
+    --couleur-carte: #2e2e2e;
+    --img-background: url(../images/rideauxSombre.png);
 }
 
 
@@ -22,15 +24,15 @@
 /*style de base*/
 
 body, header {
-  margin: 0;
-  padding: 0;
-  font-family: Arial, sans-serif;
-  background-color: var(--couleur-fond);
-  color: var(--couleur-texte);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
 }
 
 h1, h2, h3 {
-  color: var(--couleur-principale);
+    color: var(--couleur-principale);
 }
 
 
@@ -109,12 +111,12 @@ a {
     align-items: center;
     justify-content: center;
     display: flex;
-    flex-direction: row ;
+    flex-direction: row;
 }
 
 .recherche {
     flex-direction: column;
-    background-image: url("../images/rideaux.png");
+    background-image: var(--img-background);
     background-size: 120%;
     background-position: 50%;
     padding: 25px;
@@ -151,7 +153,7 @@ a {
 }
 
 .presentation_carousel {
-    background-image: url("../images/rideaux.png");
+    background-image: var(--img-background);
     background-size: 120%;
     background-position: 50%;
 }
@@ -160,6 +162,10 @@ a {
     text-align: center;
     margin: 0;
     padding: 15px;
+}
+
+#film-title {
+    color: var(--couleur-principale-dessus);
 }
 
 
