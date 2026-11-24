@@ -12,6 +12,7 @@
     --img-background: url(../images/rideaux.png);
     --img-background2: url(../images/rideauxLong.png);
     --couleur-titre: #760000;
+    --couleur-contour: #2f2f2f;
 }
 
 .dark-theme {
@@ -23,6 +24,7 @@
     --img-background: url(../images/rideauxSombre.png);
     --img-background2: url(../images/rideauxLongSombre.png);
     --couleur-titre: #FD7E7E;
+    --couleur-contour: #1e1e1e;
 }
 
 
@@ -38,7 +40,7 @@ body, header {
 }
 
 h1, h2, h3 {
-    color: var(--couleur-principale);
+    color: var(--couleur-titre);
     font-family: 'Fascinate Inline', 'Fascinate', sans-serif;
 }
 
@@ -55,7 +57,7 @@ h3 {
 }
 
 footer, nav {
-    border: 4px rgb(44, 44, 44) solid;
+    border: 4px var(--couleur-contour) solid;
     text-shadow: black 2px 2px 2px;
 }
 
