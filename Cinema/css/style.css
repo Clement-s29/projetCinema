@@ -391,7 +391,51 @@ td img {
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 1000px) {
+    /*page acceuil*/
+
+    .top_film {
+        flex-direction: column;
+    }
+
+    .presentation_carousel {
+        background-image: var(--img-background2);
+    }
+
+
+
+
+
+    /*recherche*/
+
+    .barre_recherche {
+        font-size: 1.3rem;
+    }
+
+    .recherche {
+        min-height: 1300px;
+    }
+
+    tbody td:first-child {
+        font-size: 1.7rem;
+        padding: 10px;
+    }
+
+    thead th {
+        font-size: 1.5rem;
+        padding-bottom: 15px;
+    }
+
+    .recherche input {
+        height: 35px;
+        font-size: 1.5rem;
+        width: 150px;
+    }
+
+
+
+    /**/
+
     .movie_details {
         flex-direction: column;
         padding: 30px 15px;
