@@ -1,39 +1,79 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Movie Details | Cinema</title>
+    <head>
+        <meta charset="UTF-8">
+        <link href="../css/style.css" rel="stylesheet">
+        <title>Page du Film</title>
+        <script src="https://kit.fontawesome.com/6233460964.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
 
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+        <header>
+            <nav>
+                <ul class="navigation" aria-label="Liste de liens de navigations">  
+                    <li><a href="index.html"><i class="fa-solid fa-house-user"></i></a></li>
+                    <li><a href="recherche.html">Rechercher</a></li>
+                    <li><a href="#">Lien</a></li>
+                    <li id="navigation_d"><button id="bouton-theme"><i id="iconMode" class="fa-solid fa-sun"></i></button></li>
 
-    <header> 
-        <nav>
-            <a href="index.html">Accueil</a>
-        </nav>
-    </header>
+                </ul>
+            </nav>
 
-    <main>
-        <section class="movie_details">
-            <div class="movie_poster"></div>
-            <div class="movie_info">
+        </header>
+
+        <main>
+            <div id="fond_movie_details">
                 <h1 id="movie_title">Titre du film</h1>
-                <p id="movie_year"></p>
-                <p id="movie_genre"></p>
-                <p id="movie_duration"></p>
-                <p id="movie_rating"></p>
 
-                <h3> La description</h3>
-                <p id="movie_description"></p>
+                <section class="movie_details">
 
-                <p id="movie_director"></p>
-                <p id="movie_actors"></p>
+                    <div class="movie_poster"></div>
+
+                    <div class="movie_info">
+                        <p id="movie_year"></p>
+                        <p id="movie_genre"></p>
+                        <p id="movie_duration"></p>
+                        <p id="movie_rating"></p>
+
+                        <h3> La description</h3>
+                        <p id="movie_description"></p>
+
+                        <p id="movie_director"></p>
+                        <p id="movie_actors"></p>
+
+                    </div>
+
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <div>
+                <h4>Nos réseaux</h4>
+                <a href="404.html" title="Déplacement vers notre page Instagram"><i class="fa-brands fa-instagram"></i>Instagram</a>
+                <a href="404.html" title="Déplacement vers notre page Facebook"><i class="fa-brands fa-facebook"></i>Facebook</a>
+                <a href="404.html" title="Déplacement vers notre page X (Twiter)"><i class="fa-brands fa-x-twitter"></i>X (Twiter)</a>
             </div>
 
-        </section>
-    </main>
-    <script type="text/javascript" src="../js/movie.js"></script>
-</body>    
+            <div>
+                <h4>Nous contacter :</h4>
+                <p>Service Client : 02 35 48 72 64</p>
+                <p>E-mail : cinema.corporation@gmail.com</p>
+            </div>
+
+            <div>
+                <h4>A propos :</h4>
+                <a href="404.html" title="Déplacement vers la page de notre Groupe">Le Groupe Cinema Corporation</a>
+                <a href="404.html" title="Déplacement vers la page de recrutement">Nous recrutons</a>
+            </div>
+
+            <div class="copyright">
+                <p><i class="fa-regular fa-copyright"></i>Cinema Corporation - Tous droits réservés</p>
+            </div>
+
+        </footer>
+
+
+        <script type="text/javascript" src="../js/movie.js"></script>
+    </body>    
 </html>
