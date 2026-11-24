@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Fascinate&family=Fascinate+Inline&family=Federo&display=swap');
+
 /*variables couleurs*/
 
 :root {
@@ -8,15 +10,17 @@
     --couleur-principale-dessus: #b40000;
     --couleur-carte: #f0f0f0;
     --img-background: url(../images/rideaux.png);
+    --couleur-titre: #760000;
 }
 
 .dark-theme {
-    --couleur-fond: #393939;
+    --couleur-fond: #2f2f2f;
     --couleur-texte: #f0f0f0;
     --couleur-principale: #590000;
     --couleur-principale-dessus: #a00000;
     --couleur-carte: #2e2e2e;
     --img-background: url(../images/rideauxSombre.png);
+    --couleur-titre: #FD7E7E;
 }
 
 
@@ -26,16 +30,32 @@
 body, header {
     margin: 0;
     padding: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Faculty Glyphic', 'Federo', sans-serif;
     background-color: var(--couleur-fond);
     color: var(--couleur-texte);
 }
 
 h1, h2, h3 {
     color: var(--couleur-principale);
+    font-family: 'Fascinate Inline', 'Fascinate', sans-serif;
 }
 
+h1 {
+    font-size: 4rem;
+}
 
+h2 {
+    font-size: 2.7rem;
+}
+
+h3 {
+    font-size: 1.9rem;
+}
+
+footer, nav {
+    border: 4px rgb(44, 44, 44) solid;
+    text-shadow: black 2px 2px 2px;
+}
 
 /*footer*/
 
@@ -54,7 +74,6 @@ footer > div {
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
-
 }
 
 footer > div a {
@@ -193,7 +212,16 @@ button:hover {
 }
 
 #film-title {
-    color: var(--couleur-principale-dessus);
+    color: var(--couleur-titre);
+}
+
+.film-info p {
+    font-weight: 600;
+}
+
+.fa-star-half-stroke, .fa-star {
+    color: var(--couleur-titre);
+    font-size: 2rem;
 }
 
 
