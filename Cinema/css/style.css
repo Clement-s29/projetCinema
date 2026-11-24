@@ -13,6 +13,7 @@
     --img-background2: url(../images/rideauxLong.png);
     --couleur-titre: #760000;
     --couleur-contour: #2f2f2f;
+    --couleur-recherche: #404040;
 }
 
 .dark-theme {
@@ -25,6 +26,7 @@
     --img-background2: url(../images/rideauxLongSombre.png);
     --couleur-titre: #FD7E7E;
     --couleur-contour: #1e1e1e;
+    --couleur-recherche: #2f2f2f;
 }
 
 
@@ -260,9 +262,13 @@ button:hover {
     justify-content: flex-start;
 }
 
-.recherche textarea {
+.recherche input {
     margin: 15px;
-    padding: 5px;
+    padding: 10px;
+    border-radius: 20px;
+    width: 120px;
+    background-color: var(--couleur-recherche);
+    color: var(--couleur-texte-secondaire);
 }
 
 .affiche_recherche {
@@ -270,17 +276,69 @@ button:hover {
     height: 190px;
 }
 
-#colonne1 {
-    column-width: 80px;
-}
-
 #colonne2 {
-    column-width: 50px;
+    column-width: 100px;
 }
 
 #colonne3 {
-    column-width: 100px;
+    column-width: 180px;
 }
+
+.barre_recherche {
+    width: 750px;
+    border: black solid 4px;
+    border-radius: 20px;
+    background-color: var(--couleur-contour);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 10px;
+    margin-bottom: 30px;
+}
+
+.recherche label {
+    font-family: 'Faculty Glyphic', 'Federo', sans-serif;
+    color: var(--couleur-texte-secondaire);
+}
+
+thead th {
+    text-align: center;
+}
+
+tbody tr {
+    background-color: var(--couleur-contour);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--couleur-recherche);
+    
+}
+
+tbody td {
+    align-items: center;
+    justify-content: center;
+    color: var(--couleur-texte-secondaire);
+    text-align: center;
+}
+
+tbody td:first-child {
+    font-size: 2rem;
+    padding: 15px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+tbody td {
+    padding: 10px;
+}
+
+td img {
+    border-radius: 10px;
+}
+
+
 
 /*page movie details*/
 
