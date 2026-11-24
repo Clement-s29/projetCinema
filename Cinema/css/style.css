@@ -83,8 +83,8 @@ ul {
 
 .navigation li {
     float: left;
-    font-size: 1.3rem;
-    padding: 10px;
+    font-size: 1.7rem;
+    padding: 25px;
     padding-left: 15px;
     padding-right: 15px;
     color: var(--couleur-texte-secondaire);
@@ -96,6 +96,11 @@ ul {
 
 #navigation_d {
     float: right;
+    padding: 15px;
+}
+
+#navigation_d:hover {
+    background-color: var(--couleur-principale)
 }
 
 a {
