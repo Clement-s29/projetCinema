@@ -10,6 +10,7 @@
     --couleur-principale-dessus: #b40000;
     --couleur-carte: #f0f0f0;
     --img-background: url(../images/rideaux.png);
+    --img-background2: url(../images/rideauxLong.png);
     --couleur-titre: #760000;
 }
 
@@ -20,6 +21,7 @@
     --couleur-principale-dessus: #a00000;
     --couleur-carte: #2e2e2e;
     --img-background: url(../images/rideauxSombre.png);
+    --img-background2: url(../images/rideauxLongSombre.png);
     --couleur-titre: #FD7E7E;
 }
 
@@ -55,6 +57,12 @@ h3 {
 footer, nav {
     border: 4px rgb(44, 44, 44) solid;
     text-shadow: black 2px 2px 2px;
+}
+
+#titre_page {
+    text-align: center;
+    margin: 0;
+    padding: 10px;
 }
 
 /*footer*/
@@ -136,14 +144,6 @@ a {
     justify-content: center;
     display: flex;
     flex-direction: row;
-}
-
-.recherche {
-    flex-direction: column;
-    background-image: var(--img-background);
-    background-size: 120%;
-    background-position: 50%;
-    padding: 25px;
 }
 
 .top_film p, .recherche p {
@@ -238,6 +238,16 @@ button:hover {
 
 
 /*recherche film*/
+
+.recherche {
+    flex-direction: column;
+    background-image: var(--img-background2);
+    background-size: 120%;
+    background-position: 50%;
+    padding: 25px;
+    min-height: 500px;
+    justify-content: flex-start;
+}
 
 .recherche textarea {
     margin: 15px;
