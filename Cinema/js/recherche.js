@@ -58,15 +58,15 @@ function rechercheFilm() {
                         if (film.Poster == "N/A") {
                             const pasImage = document.createElement("p");
                             pasImage.textContent = "Poster Inexistant"
+                            lien.appendChild(pasImage);
                         }
                         else {
                             const image = document.createElement("img");
                             image.src = film.Poster;
                             image.alt = film.Title;
                             image.classList.add("affiche_recherche");
+                            lien.appendChild(image);
                         }
-
-                        lien.appendChild(image);
 
                         affiche.appendChild(lien);
 
