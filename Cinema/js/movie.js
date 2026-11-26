@@ -15,10 +15,10 @@ fetch(url)
             document.querySelector("#movie_year").textContent = data.Year;
             document.querySelector("#movie_genre").textContent = data.Genre;
             document.querySelector("#movie_duration").textContent = data.Runtime;
-            document.querySelector("#movie_rating").textContent = "IMDb : " + data.imdbRating;
+            document.querySelector("#movie_rating").textContent = data.imdbRating;
             document.querySelector("#movie_description").textContent = data.Plot;
-            document.querySelector("#movie_director").textContent = "Réalisateur : " + data.Director;
-            document.querySelector("#movie_actors").textContent = "Acteurs : " + data.Actors;
+            document.querySelector("#movie_director").textContent = data.Director;
+            document.querySelector("#movie_actors").textContent = data.Actors;
 
             const poster = document.createElement("img");
             poster.src = data.Poster;
