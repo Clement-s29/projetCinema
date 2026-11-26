@@ -28,6 +28,8 @@ function rechercheFilm() {
         urlRecherche += "&y=" + date.value;
     }
 
+    console.log(urlRecherche)
+
     fetch(urlRecherche)
         .then(response => response.json())
         .then(data => {
@@ -89,3 +91,4 @@ function rechercheFilm() {
 
 
 recherche.addEventListener("input", _.debounce(rechercheFilm, 300));
+date.addEventListener("input", _.debounce(rechercheFilm, 300));

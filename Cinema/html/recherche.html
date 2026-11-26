@@ -16,7 +16,6 @@
                 <ul class="navigation" aria-label="Liste de liens de navigations">  
                     <li><a href="index.html"><i class="fa-solid fa-house-user"></i></a></li>
                     <li><a href="#">Rechercher</a></li>
-                    <li><a href="#">Lien</a></li>
                     <li id="navigation_d"><button id="bouton-theme"><i id="iconMode" class="fa-solid fa-sun"></i></button></li>
 
                 </ul>
@@ -26,7 +25,17 @@
 
         <main>
             <div class="recherche">
-                <textarea id="recherche_input"></textarea>
+
+                <h1 id="titre_page">Recherche</h1>
+
+                <div class="barre_recherche">
+                    <label>Titre du film :</label>
+                    <input id="recherche_input" type="text">
+
+                    <label>Année de sortie :</label>
+                    <input id="rechercheDate" type="number">
+
+                </div>
 
                 <table>
                     <thead>
