@@ -309,5 +309,22 @@ button:hover {
     }
 }
 
+@media (max-width: 1200px) {
+
+   
+    .top_film,
+    .recherche {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .film-info {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+}
+
 
 

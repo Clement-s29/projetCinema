@@ -105,3 +105,5 @@ prev.addEventListener("click", () => {
     afficherFilm();
 });
 //getMovie();
+
+
