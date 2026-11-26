@@ -28,7 +28,7 @@
     --img-background3: url(../images/rideauxPlusLongSombre.png);
     --couleur-titre: #FD7E7E;
     --couleur-contour: #1e1e1e;
-    --couleur-recherche: #2f2f2f;
+    --couleur-recherche: #0b0b0b;
 }
 
 
@@ -219,7 +219,6 @@ button:hover {
 
 #film-title {
     color: var(--couleur-titre);
-    margin-top: 70px;
 }
 
 .film-info p {
@@ -338,6 +337,13 @@ tbody td:first-child {
 tbody td:last-child {
     inline-size: 140px;
 }
+tbody td:last-child {
+    max-width: 150px;
+}
+
+.lien_recherche, .lien_recherche p {
+    max-width: 130px;
+}
 
 table {
     border-collapse: collapse;
@@ -370,8 +376,8 @@ td img {
 }
 
 .movie_poster img {
-    width: 320px;
-    height: 470px;
+    width: 480px;
+    height: 705px;
     object-fit: cover;
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
@@ -411,6 +417,10 @@ td img {
     margin-top: 20px;
 }
 
+#titre_nota {
+    inline-size: 400px;
+}
+
 
 
 @media (max-width: 1000px) {
@@ -434,6 +444,7 @@ td img {
 
     .presentation_carousel {
         background-image: var(--img-background2);
+        min-height: 1600px;
     }
 
     .film-info p {
@@ -442,6 +453,14 @@ td img {
 
     #notation {
         font-size: 1.1rem;
+    }
+
+    #film-title {
+        margin-top: 50px;
+    }
+
+    .film-info {
+        height: 640px;
     }
 
 
@@ -453,7 +472,7 @@ td img {
     }
 
     .recherche {
-        min-height: 1300px;
+        min-height: 1500px;
     }
 
     tbody td:first-child {
@@ -509,6 +528,11 @@ td img {
     #titre_nota {
         inline-size: 380px;
         align-self: center;
+    }
+
+    #movie_title {
+        inline-size: 600px;
+        justify-self: center;
     }
 
 }
