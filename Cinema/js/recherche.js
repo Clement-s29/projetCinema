@@ -28,6 +28,8 @@ function rechercheFilm() {
         urlRecherche += "&y=" + date.value;
     }
 
+    console.log(urlRecherche)
+
     fetch(urlRecherche)
         .then(response => response.json())
         .then(data => {
@@ -48,31 +50,24 @@ function rechercheFilm() {
                         const annee = document.createElement("td");
                         const affiche = document.createElement("td");
 
-                        // Titre et année
                         titre.textContent = film.Title;
                         annee.textContent = film.Year;
 
-                        // Création du lien
                         const lien = creerLienFilm(film);
 
-                        // Création de l'image
                         const image = document.createElement("img");
                         image.src = film.Poster;
                         image.alt = film.Title;
                         image.classList.add("affiche_recherche");
 
-                        // Ajouter l'image au lien
                         lien.appendChild(image);
 
-                        // Ajouter le lien à la cellule
                         affiche.appendChild(lien);
 
-                        // Ajouter les cellules à la ligne
                         ligne.appendChild(titre);
                         ligne.appendChild(annee);
                         ligne.appendChild(affiche);
 
-                        // Ajouter la ligne au tableau
                         tableau.appendChild(ligne);
                     }
                 });
@@ -90,3 +85,7 @@ function rechercheFilm() {
 
 
 recherche.addEventListener("input", _.debounce(rechercheFilm, 300));
+<<<<<<< HEAD
+=======
+date.addEventListener("input", _.debounce(rechercheFilm, 300));
+>>>>>>> main
