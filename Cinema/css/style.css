@@ -255,6 +255,14 @@ button:hover {
     background-size: cover;
 }
 
+#film_404 {
+    border-radius: 20px;
+}
+
+#film_404:hover {
+    scale: 1.05;
+}
+
 
 
 /*recherche film*/
