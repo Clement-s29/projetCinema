@@ -11,6 +11,8 @@ fetch(url)
 
         if (data.Response === "True") {
 
+            //console.log(data)
+
             document.querySelector("#movie_title").textContent = data.Title;
             document.querySelector("#movie_year").textContent = data.Year;
             document.querySelector("#movie_genre").textContent = data.Genre;
