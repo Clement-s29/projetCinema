@@ -543,6 +543,23 @@ td img {
         justify-self: center;
     }
 
+
+
+    /*404*/
+
+    #main_404 {
+        min-height: 1500px;
+    }
+
+    #film_404 img {
+        width: 500px;
+        height: 721px;
+    }
+
+    .titre_404 {
+        font-size: 10rem;
+    }
+
 }
 
 
