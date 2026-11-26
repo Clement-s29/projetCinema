@@ -10,6 +10,7 @@ const title = document.querySelector("#film-title");
 const year = document.querySelector("#film-year");
 const genre = document.querySelector("#film-genre");
 const plot = document.querySelector("#film-plot");
+const lienFilm = document.querySelector("#lien-film");
 const prev = document.querySelector("#prev");
 const next = document.querySelector("#next");
 const note = document.querySelector("#notation");
@@ -35,6 +36,7 @@ Promise.all(
 
 function afficherFilm() {
     const film = films[filmActuel];
+    lienFilm.href = "movie.html?id=" + film.imdbID;
 
     poster.src = film.Poster;
     poster.alt = film.Title;
