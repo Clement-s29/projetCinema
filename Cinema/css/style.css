@@ -232,6 +232,10 @@ button:hover {
     font-size: 2rem;
 }
 
+#lien-film img:hover {
+    scale: 1.05;
+}
+
 
 
 /*page erreur 404*/
@@ -345,6 +349,10 @@ tbody td {
 
 td img {
     border-radius: 10px;
+}
+
+.lien_recherche img:hover {
+    scale: 1.05;
 }
 
 
