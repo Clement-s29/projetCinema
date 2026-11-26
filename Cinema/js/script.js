@@ -90,7 +90,17 @@ function afficherFilm() {
 
 }
 
-///pour la fleche next=>:
+setInterval(() => {
+    filmActuel++;
+
+    if (filmActuel >= films.length) {
+        filmActuel =0;
+    }
+
+    afficherFilm();
+}, 15000);
+
+//pour la fleche next=>:
 next.addEventListener("click", () => {
     filmActuel++;
 
@@ -101,7 +111,7 @@ next.addEventListener("click", () => {
     afficherFilm();
 });
 
-///pour la fleche précédent<=:
+//pour la fleche précédent<=:
 prev.addEventListener("click", () => {
     filmActuel--;
 

@@ -2,6 +2,8 @@ const API_KEY = "8b2d5eb6";
 
 const url = `https://www.omdbapi.com/?apikey=${API_KEY}&t=404:error-not-found`;
 
+const lienFilm = document.querySelector("#lien-film-404");
+
 fetch(url)
     .then(response => response.json())
     .then(data => {
@@ -10,6 +12,7 @@ fetch(url)
 
         if (data.Response === "True") {
             const affiche404 = document.createElement("img");
+            lienFilm.href = "movie.html?id=" + data.imdbID;
             affiche404.src = data.Poster;
             affiche404.alt = data.Title;
             document.querySelector("#film_404").appendChild(affiche404)

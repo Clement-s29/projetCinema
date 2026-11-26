@@ -22,12 +22,17 @@ fetch(url)
             document.querySelector("#movie_director").textContent = data.Director;
             document.querySelector("#movie_actors").textContent = data.Actors;
 
-            const poster = document.createElement("img");
-            poster.src = data.Poster;
-            poster.alt = data.Title;
-
-            document.querySelector(".movie_poster").appendChild(poster);
-
+            if (data.Poster == "N/A") {
+                const pasPoster = document.createElement("p");
+                pasPoster.textContent = "Affiche Inexistante"
+                document.querySelector(".movie_poster").appendChild(pasPoster);
+            }
+            else {
+                const poster = document.createElement("img");
+                poster.src = data.Poster;
+                poster.alt = data.Title;
+                document.querySelector(".movie_poster").appendChild(poster);
+            }
 
 
             if (data.Ratings.length == 0) {

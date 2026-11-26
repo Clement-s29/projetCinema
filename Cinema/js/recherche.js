@@ -58,7 +58,7 @@ function rechercheFilm() {
 
                         if (film.Poster == "N/A") {
                             const pasImage = document.createElement("p");
-                            pasImage.textContent = "Poster Inexistant"
+                            pasImage.textContent = "Affiche Inexistante"
                             lien.appendChild(pasImage);
                         }
                         else {
