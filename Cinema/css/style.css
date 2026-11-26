@@ -331,6 +331,10 @@ tbody td:first-child {
     inline-size: 350px;
 }
 
+tbody td:last-child {
+    inline-size: 140px;
+}
+
 table {
     border-collapse: collapse;
 }
