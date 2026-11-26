@@ -37,6 +37,7 @@ Promise.all(
 function afficherFilm() {
     const film = films[filmActuel];
     lienFilm.href = "movie.html?id=" + film.imdbID;
+    lienFilm.title = "Déplacement vers la page : " + film.Title
 
     poster.src = film.Poster;
     poster.alt = film.Title;

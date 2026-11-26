@@ -13,6 +13,7 @@ fetch(url)
         if (data.Response === "True") {
             const affiche404 = document.createElement("img");
             lienFilm.href = "movie.html?id=" + data.imdbID;
+            lienFilm.title = "Déplacement vers la page : " + data.Title
             affiche404.src = data.Poster;
             affiche404.alt = data.Title;
             document.querySelector("#film_404").appendChild(affiche404)

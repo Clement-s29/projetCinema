@@ -14,6 +14,7 @@ function creerLienFilm(film) {
     lien.classList.add("lien_recherche")
 
     lien.href = `movie.html?id=${film.imdbID}`;
+    lien.title = "Déplacement vers la page : " + film.Title
 
     return lien;
 }
