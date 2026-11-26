@@ -392,6 +392,18 @@ td img {
 
 
 @media (max-width: 1000px) {
+    /*footer*/
+
+    footer div a, footer div p {
+        font-size: 1rem;
+    }
+
+    footer h4 {
+        font-size: 1.2rem;
+    }
+
+
+
     /*page acceuil*/
 
     .top_film {
@@ -402,7 +414,13 @@ td img {
         background-image: var(--img-background2);
     }
 
+    .film-info p {
+        font-size: 1.5rem;
+    }
 
+    #notation {
+        font-size: 1.1rem;
+    }
 
 
 
@@ -442,13 +460,14 @@ td img {
         gap: 25px;
     }
     .movie_poster img {
-        width: 240px;
-        height: 350px;
+        width: 360px;
+        height: 525px;
     }
     
     .movie_info {
         text-align: center;
     }
+
 }
 
 
