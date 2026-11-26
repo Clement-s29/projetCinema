@@ -12,6 +12,8 @@ console.log(recherche);
 function creerLienFilm(film) {
     const lien = document.createElement("a");
 
+    lien.classList.add("lien_recherche")
+
     lien.href = `movie.html?id=${film.imdbID}`;
 
     return lien;
