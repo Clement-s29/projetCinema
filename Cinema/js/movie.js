@@ -37,7 +37,6 @@ fetch(url)
                 while (internetNote >= 1){
                     if (internetNote >= 2) {
                         internetNote -= 2
-                        console.log("passé")
                         const etoile = document.createElement("i")
                         etoile.classList.add("fa-solid")
                         etoile.classList.add("fa-star")

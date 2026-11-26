@@ -11,6 +11,7 @@
     --couleur-carte: #f0f0f0;
     --img-background: url(../images/rideaux.png);
     --img-background2: url(../images/rideauxLong.png);
+    --img-background3: url(../images/rideauxPlusLong.png);
     --couleur-titre: #760000;
     --couleur-contour: #2f2f2f;
     --couleur-recherche: #404040;
@@ -24,6 +25,7 @@
     --couleur-carte: #2e2e2e;
     --img-background: url(../images/rideauxSombre.png);
     --img-background2: url(../images/rideauxLongSombre.png);
+    --img-background3: url(../images/rideauxPlusLongSombre.png);
     --couleur-titre: #FD7E7E;
     --couleur-contour: #1e1e1e;
     --couleur-recherche: #2f2f2f;
@@ -217,10 +219,12 @@ button:hover {
 
 #film-title {
     color: var(--couleur-titre);
+    margin-top: 70px;
 }
 
 .film-info p {
     font-weight: 600;
+    color: var(--couleur-texte);
 }
 
 .fa-star-half-stroke, .fa-star {
@@ -324,6 +328,7 @@ tbody td {
 tbody td:first-child {
     font-size: 2rem;
     padding: 15px;
+    inline-size: 350px;
 }
 
 table {
@@ -385,10 +390,15 @@ td img {
 }
 
 #fond_movie_details {
-    background-image: var(--img-background);
-    background-size: cover;
+    background-image: var(--img-background3);
+    background-size: 120%;
     background-position: center;
 }
+
+#movie_rating {
+    margin-top: 20px;
+}
+
 
 
 @media (max-width: 1000px) {
@@ -490,23 +500,5 @@ td img {
     }
 
 }
-
-@media (max-width: 1200px) {
-
-   
-    .top_film,
-    .recherche {
-        flex-direction: column;
-        padding: 15px;
-    }
-
-    .film-info {
-        width: 100%;
-        height: auto;
-        padding: 10px;
-    }
-
-}
-
 
 
