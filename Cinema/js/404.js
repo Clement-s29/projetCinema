@@ -1,5 +1,3 @@
-const API_KEY = "8b2d5eb6";
-
 const url = `https://www.omdbapi.com/?apikey=${API_KEY}&t=404:error-not-found`;
 
 const lienFilm = document.querySelector("#lien-film-404");

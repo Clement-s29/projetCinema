@@ -1,5 +1,3 @@
-const API_KEY = "8b2d5eb6";
-
 const params= new URLSearchParams(window.location.search);
 const movieId = params.get("id");
 
@@ -35,11 +33,12 @@ fetch(url)
             }
 
 
-            if (data.Ratings.length == 0) {
+            if (data.Ratings.length == 0 || data.Ratings[0].Source != "Internet Movie Database") {
                 note.textContent = "Pas encore de notation"
             }
             else {
                 let internetNote = parseFloat(data.Ratings[0].Value.slice(0, -3))
+                console.log(data.Ratings)
                 let compteur = 5
                 while (internetNote >= 1){
                     if (internetNote >= 2) {

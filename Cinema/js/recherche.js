@@ -2,7 +2,6 @@ const recherche = document.getElementById("recherche_input");
 const date = document.getElementById("rechercheDate");
 const tableau = document.getElementById("tableauFilms");
 
-const API_KEY = "8b2d5eb6";
 const url = `https://www.omdbapi.com/?apikey=${API_KEY}&`;
 
 
